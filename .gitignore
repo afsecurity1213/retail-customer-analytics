@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+data/*.xlsx
+images/*.png
+images/*.jpg
