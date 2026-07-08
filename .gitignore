@@ -3,6 +3,6 @@ __pycache__/
 *.pyo
 *.pyd
 .DS_Store
-data/*.xlsx
-images/*.png
-images/*.jpg
+#data/*.xlsx
+#images/*.png
+#images/*.jpg
